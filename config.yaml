@@ -3,7 +3,7 @@
 # Jadi ini tuh konfigurasi utama dari banyak notebook
 
 seed: 42
-data_path: "data/wifi_localization.txt"
+data_path: "data/wifi_localization_berlabel.csv"
 cv_folds: 5
 figures_dir: "results/figures"
 
