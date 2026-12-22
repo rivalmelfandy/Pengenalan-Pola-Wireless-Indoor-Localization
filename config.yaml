@@ -1,0 +1,9 @@
+# FYI config.yaml ini adalah pusat file konfigurasi yang nyimpan parameter eksperimen projek di satu tempat supaya gak tersebar dan ditulis secara manual dalam banyak sel kode
+# Fungsinya juga buat menjaga konsistensi supaya gak terjadi human error
+# Jadi ini tuh konfigurasi utama dari banyak notebook
+
+seed: 42
+data_path: "data/wifi_localization.txt"
+cv_folds: 5
+figures_dir: "results/figures"
+
