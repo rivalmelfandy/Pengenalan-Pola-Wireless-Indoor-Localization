@@ -1,0 +1,8 @@
+temuan,bukti,keputusan
+Kelas seimbang sempurna,"4 kelas x 500 sampel (25,00% masing-masing); lihat eda_distribusi_kelas.png",Accuracy dan macro-F1 sama-sama layak sebagai metrik utama; CV memakai StratifiedKFold
+Korelasi antarfitur tinggi,"r(sinyal_1, sinyal_4)=0,92; r(sinyal_6, sinyal_7)=0,72; r(sinyal_3, sinyal_5)=0,62","Menjadi dasar fitur selisih P1 (3 pasangan) dan eksperimen PCA; GNB dipakai apa adanya karena asumsi independensi GaussianNB memang dilanggar, hasilnya tetap dilaporkan"
+Sebaran fitur tidak seragam,"Std fitur 3,42 dBm (sinyal_2) sampai 11,47 dBm (sinyal_4); median -52 sampai -83 dBm",StandardScaler diuji sebagai varian Pipeline; dampaknya dinilai lewat notebook 03
+Data tersusun berurutan per kelas,"Tepat 4 blok label (1,2,3,4) masing-masing 500 baris; hanya 3 perubahan label (lihat 01_urutan_label.csv)","Seluruh split memakai StratifiedKFold(shuffle=True, random_state=42); tidak ada hold-out berurutan yang bisa membuat fold hanya berisi satu kelas"
+Tidak ada missing value dan tidak ada duplikat,missing = 0; duplikat baris penuh = 0; duplikat vektor fitur antar kelas = 0; kombinasi fitur identik beda label = 0,Tidak perlu imputasi maupun penghapusan duplikat pada prapemrosesan
+Outlier IQR ada pada semua fitur namun bernilai dBm yang sah,"Terbanyak 59 sampel pada sinyal_1 (2,95%); rentang data -100 s.d. -10 dBm tetap dalam batas fisik RSSI",Outlier dipertahankan; alasan karakteristik pengukuran Wi-Fi didokumentasikan di notebook 02
+Sebagian kecil sampel sangat mirip dengan sampel lain,0 sampel berjarak 0 dan 125 sampel berjarang <= 2.0 ke tetangga terdekatnya,Dicatat sebagai risiko kemiripan / potensi optimisme validasi; estimasi generalisasi tetap mengandalkan nested CV dan prediksi out-of-fold

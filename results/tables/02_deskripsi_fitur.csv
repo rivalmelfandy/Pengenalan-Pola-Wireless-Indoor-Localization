@@ -1,0 +1,11 @@
+fitur,sumber,deskripsi
+sinyal_1,asli,RSSI pemancar Wi-Fi ke-1 (dBm)
+sinyal_2,asli,RSSI pemancar Wi-Fi ke-2 (dBm)
+sinyal_3,asli,RSSI pemancar Wi-Fi ke-3 (dBm)
+sinyal_4,asli,RSSI pemancar Wi-Fi ke-4 (dBm)
+sinyal_5,asli,RSSI pemancar Wi-Fi ke-5 (dBm)
+sinyal_6,asli,RSSI pemancar Wi-Fi ke-6 (dBm)
+sinyal_7,asli,RSSI pemancar Wi-Fi ke-7 (dBm)
+diff_s1_s4,P1,"sinyal_1 - sinyal_4 (pasangan berkorelasi r=0,92)"
+diff_s6_s7,P1,"sinyal_6 - sinyal_7 (pasangan berkorelasi r=0,72)"
+diff_s3_s5,P1,"sinyal_3 - sinyal_5 (pasangan berkorelasi r=0,62)"
