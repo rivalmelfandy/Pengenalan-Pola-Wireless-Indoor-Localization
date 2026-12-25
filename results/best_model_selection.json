@@ -1,0 +1,22 @@
+{
+  "selected_model_id": "gnb__no-scale__no-pca",
+  "algorithm": "gnb",
+  "scale": false,
+  "pca": false,
+  "p1": false,
+  "selected_macro_f1_mean": 0.9830171817799348,
+  "selected_macro_f1_std": 0.005974787281250463,
+  "highest_macro_f1_mean_model": "knn__no-scale__no-pca",
+  "highest_macro_f1_mean": 0.9869969006166119,
+  "highest_macro_f1_std": 0.004482475159426188,
+  "near_tied_models_within_one_max_std": [
+    "knn__no-scale__no-pca",
+    "knn__scale__no-pca",
+    "knn__scale__pca",
+    "knn__no-scale__pca",
+    "gnb__no-scale__no-pca",
+    "gnb__scale__no-pca",
+    "gnb__no-scale__pca"
+  ],
+  "selection_rule": "Macro-F1 rata-rata outer CV tertinggi; bila selisih terhadap model teratas tidak melebihi std terbesar dari pasangan, pilih konfigurasi lebih sederhana/cepat (tanpa PCA, tanpa scaler, fitur lebih sedikit, inferensi lebih cepat)."
+}

@@ -1,0 +1,2 @@
+model_id,accuracy_oof,precision_macro_oof,recall_macro_oof,f1_macro_oof,macro_roc_auc_ovr,macro_average_precision,n_errors
+gnb__no-scale__no-pca,0.983,0.9834056027964595,0.9829999999999999,0.9830229878973068,0.9988293333333333,0.996763705985894,34
