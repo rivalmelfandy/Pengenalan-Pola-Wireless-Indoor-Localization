@@ -49,19 +49,19 @@ OOF), lalu dilatih ulang pada seluruh data dan disimpan ke `results/best_model.j
 
 | Peringkat | Konfigurasi | Akurasi | Precision macro | Recall macro | Macro-F1 | Waktu fit+tuning (s/fold) | Inferensi (ms/sampel) |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | knn, tanpa scaler, tanpa PCA | 0,987 ± 0,004 | 0,987 | 0,987 | 0,987 ± 0,004 | 0,781 | 0,009 ± 0,001 |
-| 2 | knn, scaler, tanpa PCA | 0,985 ± 0,004 | 0,985 | 0,985 | 0,985 ± 0,004 | 0,933 | 0,013 ± 0,002 |
-| 3 | knn, scaler, PCA | 0,985 ± 0,007 | 0,985 | 0,985 | 0,985 ± 0,007 | 4,331 | 0,010 ± 0,002 |
-| 4 | knn, tanpa scaler, PCA | 0,984 ± 0,007 | 0,984 | 0,984 | 0,984 ± 0,007 | 3,650 | 0,008 ± 0,001 |
-| 5 | gnb, tanpa scaler, tanpa PCA | 0,983 ± 0,006 | 0,983 | 0,983 | 0,983 ± 0,006 | 0,038 | 0,002 ± 0,000 |
-| 6 | gnb, scaler, tanpa PCA | 0,983 ± 0,006 | 0,983 | 0,983 | 0,983 ± 0,006 | 0,042 | 0,002 ± 0,000 |
-| 7 | gnb, tanpa scaler, PCA | 0,983 ± 0,008 | 0,983 | 0,983 | 0,983 ± 0,008 | 0,186 | 0,002 ± 0,000 |
-| 8 | lda, tanpa scaler, PCA | 0,973 ± 0,009 | 0,975 | 0,973 | 0,973 ± 0,009 | 0,184 | 0,002 ± 0,000 |
-| 9 | lda, scaler, PCA | 0,972 ± 0,009 | 0,975 | 0,972 | 0,972 ± 0,009 | 0,220 | 0,003 ± 0,000 |
-| 10 | lda, tanpa scaler, tanpa PCA | 0,972 ± 0,010 | 0,974 | 0,972 | 0,972 ± 0,009 | 0,038 | 0,002 ± 0,000 |
-| 11 | lda, scaler, tanpa PCA | 0,972 ± 0,010 | 0,974 | 0,972 | 0,972 ± 0,009 | 0,044 | 0,003 ± 0,000 |
-| 12 | gnb, scaler, PCA | 0,954 ± 0,015 | 0,956 | 0,954 | 0,954 ± 0,015 | 0,212 | 0,003 ± 0,000 |
-| 13 | Dummy (most_frequent) | 0,250 ± 0,000 | 0,063 | 0,250 | 0,100 ± 0,000 | 0,023 | 0,000 ± 0,000 |
+| 1 | knn, tanpa scaler, tanpa PCA | 0,987 ± 0,004 | 0,987 | 0,987 | 0,987 ± 0,004 | 1,011 | 0,011 ± 0,001 |
+| 2 | knn, scaler, tanpa PCA | 0,985 ± 0,004 | 0,985 | 0,985 | 0,985 ± 0,004 | 1,027 | 0,010 ± 0,001 |
+| 3 | knn, scaler, PCA | 0,985 ± 0,007 | 0,985 | 0,985 | 0,985 ± 0,007 | 4,807 | 0,011 ± 0,002 |
+| 4 | knn, tanpa scaler, PCA | 0,984 ± 0,007 | 0,984 | 0,984 | 0,984 ± 0,007 | 4,587 | 0,012 ± 0,001 |
+| 5 | gnb, tanpa scaler, tanpa PCA | 0,983 ± 0,006 | 0,983 | 0,983 | 0,983 ± 0,006 | 0,042 | 0,002 ± 0,000 |
+| 6 | gnb, scaler, tanpa PCA | 0,983 ± 0,006 | 0,983 | 0,983 | 0,983 ± 0,006 | 0,048 | 0,003 ± 0,000 |
+| 7 | gnb, tanpa scaler, PCA | 0,983 ± 0,008 | 0,983 | 0,983 | 0,983 ± 0,008 | 0,203 | 0,003 ± 0,000 |
+| 8 | lda, tanpa scaler, PCA | 0,973 ± 0,009 | 0,975 | 0,973 | 0,973 ± 0,009 | 0,208 | 0,003 ± 0,000 |
+| 9 | lda, scaler, PCA | 0,972 ± 0,009 | 0,975 | 0,972 | 0,972 ± 0,009 | 0,252 | 0,003 ± 0,000 |
+| 10 | lda, tanpa scaler, tanpa PCA | 0,972 ± 0,010 | 0,974 | 0,972 | 0,972 ± 0,009 | 0,042 | 0,002 ± 0,000 |
+| 11 | lda, scaler, tanpa PCA | 0,972 ± 0,010 | 0,974 | 0,972 | 0,972 ± 0,009 | 0,104 | 0,004 ± 0,000 |
+| 12 | gnb, scaler, PCA | 0,954 ± 0,015 | 0,956 | 0,954 | 0,954 ± 0,015 | 0,245 | 0,003 ± 0,000 |
+| 13 | Dummy (most_frequent) | 0,250 ± 0,000 | 0,063 | 0,250 | 0,100 ± 0,000 | 0,026 | 0,000 ± 0,000 |
 
 Catatan: std inferensi pada tabel adalah std antar-fold dari rata-rata 10 pengulangan; std antar-pengulangan per fold
 tersedia di kolom `inference_ms_per_sample_std_repeats` pada `metrics_cv.csv`.
@@ -139,9 +139,9 @@ Tujuh konfigurasi (empat k-NN dan tiga GNB) berada dalam rentang satu std dari m
 
 **[Fakta]** k-NN tanpa scaler/PCA memiliki macro-F1 rata-rata tertinggi (0,987 ± 0,004), tetapi selisihnya terhadap
 GNB tanpa scaler/PCA (0,983 ± 0,006) hanya 0,004 dan lebih kecil daripada variasi antar-fold. Karena itu **tidak
-dapat diklaim bahwa k-NN lebih unggul secara meyakinkan**. GNB membutuhkan waktu fit+tuning 0,038 s/fold
-(k-NN: 0,781 s/fold, karena grid 16 kandidat) dan inferensi 0,002 ms/sampel (k-NN: 0,009 ms/sampel, sekitar
-empat kali lebih lambat), serta tidak perlu menyimpan seluruh data latih. Atas dasar kesederhanaan dan biaya,
+dapat diklaim bahwa k-NN lebih unggul secara meyakinkan**. GNB membutuhkan waktu fit+tuning 0,042 s/fold
+(k-NN: 1,011 s/fold, karena grid 16 kandidat) dan inferensi 0,002 ms/sampel (k-NN: 0,011 ms/sampel, sekitar
+lima kali lebih lambat), serta tidak perlu menyimpan seluruh data latih. Atas dasar kesederhanaan dan biaya,
 GNB tanpa scaler/PCA dipilih sebagai model akhir (Tabel 6.1 lengkap: `results/tradeoff.csv`). Jika prioritas
 mutlak adalah macro-F1 rata-rata, k-NN k=3 euclidean tetap merupakan alternatif yang sah.
 
