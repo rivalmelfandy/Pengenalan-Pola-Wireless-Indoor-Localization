@@ -9,7 +9,7 @@ Terhadap Akurasi dan Waktu Inferensi_
 | Anggota                 | NIM         | Tanggung jawab                                                                               |
 | ----------------------- | ----------- | -------------------------------------------------------------------------------------------- |
 | Radit Gilang Ramadhan S | 12450115282 | `src/data.py`, `src/features.py`, EDA, praproses, fitur P1 (notebook 01–02)                  |
-| Rifan Sahrul Gunawan    | (12450113215)     | `src/models.py`, `src/evaluate.py`, notebook 03–04, Bab 4 (pemodelan/validasi), Bab 5, Bab 6 |
+| Rifan Sahrul Gunawan    | 12450113215 | `src/models.py`, `src/evaluate.py`, notebook 03–04, Bab 4 (pemodelan/validasi), Bab 5, Bab 6 |
 | Rival Alvian Melfandy   | 12450110941 | `src/plots.py`, `config.yaml`, `requirements.txt`, README, integrasi laporan, slide, demo    |
 
 ## Dataset
